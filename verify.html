@@ -23,7 +23,7 @@
 
 </head>
 <body class="sub">
-<header><div class="wrap"><a class="brand" href="index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="owl-silver.png"><img src="owl-graphite.png" width="22" height="36" alt=""></picture>EventOwl</a><nav><a href="index.html">Home</a> <a href="formulas.html">Formulas</a> <a href="verify.html" aria-current="page">Verify in 5 minutes</a> <a href="faq.html">FAQ</a> <a href="comparison.html">Comparison</a> <a href="guides.html">Guides</a> <a href="changelog.html">Changelog</a></nav><a class="nav-cta" href="index.html#pro"><span>Be exclusive</span></a></div></header>
+<header><div class="wrap"><a class="brand" href="index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="owl-silver.png"><img src="owl-graphite.png" width="22" height="36" alt=""></picture>EventOwl</a><nav><a href="index.html">Home</a> <a href="formulas.html">Formulas</a> <a href="verify.html" aria-current="page">Verify in 5 minutes</a> <a href="faq.html">FAQ</a> <a href="comparison.html">Comparison</a> <a href="guides.html">Guides</a> <a href="changelog.html">Changelog</a></nav><a class="nav-cta" href="index.html#pro"><span>EventOwl Pro</span></a></div></header>
 <main class="wrap">
 <h1>Verify in 5 minutes that EventOwl only reads your account</h1>
 <p>You can check in about five minutes that EventOwl only reads your account and that its numbers are right: untick Allow Algo Trading for the panel and see that it keeps working, compare its Reconcile box with your account balance, and recompute one trade from the audit CSV.</p>
@@ -36,7 +36,7 @@
 <p>The Algo Trading button in the toolbar works too, but it switches trading off for every Expert Advisor, including the ones you trade with. The setting in the Common tab affects only the panel.</p>
 <p>You can also open the Journal tab of the Toolbox (Ctrl+T) while you use the panel. Every order request appears there, including refused ones. The panel leaves no order lines.</p>
 <h2 id="2-reconcile">2. Reconcile</h2>
-<p>The Overview tab has a Reconcile box. It adds up every deal in the history: profit, swap, commission and fee of every trade, plus deposits and withdrawals. It compares the sum with your account balance. With the full history loaded, the difference is 0.00.</p>
+<p>The Overview tab has a Reconcile box. It adds up every deal in the history: profit, swap, commission and fee of every trade, plus deposits and withdrawals. It compares the sum with your account balance. With the full history loaded, the difference is 0.00. Broker credit (a bonus booked as credit) is left out of the sum and shown on its own, because MetaTrader keeps credit outside the balance.</p>
 <p>To compare with MetaTrader itself, open the History tab, choose &quot;All history&quot;, and compare profit, commission and swap with the panel. The box also splits the sum into trades and other deals, so the two views line up.</p>
 <h2 id="3-recompute-one-trade">3. Recompute one trade</h2>
 <p>Press Export CSV. The file is written to MQL5 &gt; Files &gt; EventOwl &gt; export and opens in Excel. Each row is one trade with every input:</p>
@@ -50,10 +50,10 @@
 <li>R = net result / 1R;</li>
 <li>MAE in R = MAE in money / 1R.</li></ul>
 <h2 id="settings-you-can-leave-off">Settings you can leave off</h2>
-<p>In Tools &gt; Options &gt; Expert Advisors, &quot;Allow DLL imports&quot; can stay off and the WebRequest list can stay empty. Neither edition needs them: both use no DLL and no WebRequest. EventOwl uses no network. EventOwl Pro can send its alerts to your phone through MetaTrader's own push notifications; this is optional and off by default. The economic calendar both editions read is the one built into MetaTrader 5.</p>
+<p>In Tools &gt; Options &gt; Expert Advisors, &quot;Allow DLL imports&quot; can stay off and the WebRequest list can stay empty. Neither edition needs them in version 1.00: both use no DLL and no WebRequest, and open no connection of their own. EventOwl Pro can send its alerts to your phone through MetaTrader's own push notifications; this is optional and off by default. The economic calendar both editions read is the one built into MetaTrader 5; it comes through the terminal's own connection. A later EventOwl Pro update is planned to add one opt-in feature that needs internet access. It will be off by default, and this page will say what it connects to.</p>
 <h2 id="what-else-is-checked-before-each-release">What else is checked before each release</h2>
 <p>A script scans the source code before every build and fails the build if it finds a trade function, WebRequest, a socket function or a DLL import. A second script checks that the store text, this site and the panel's About tab say the same things.</p>
 </main>
-<footer><div class="wrap"><p>EventOwl and EventOwl Pro 1.00 for MetaTrader 5. A read-only panel. It never opens, changes or closes orders. It describes what already happened and does not forecast.</p><p>Contact: <a href="https://github.com/Lapdawgg/eventrlens/issues">GitHub issues</a>, or a private message to the author on MQL5.com.</p><p>Last updated 2026-11-23.</p></div></footer>
+<footer><div class="wrap"><p>EventOwl and EventOwl Pro 1.00 for MetaTrader 5. A read-only panel. It never opens, changes or closes orders. Its numbers describe what already happened.</p><p>Contact: <a href="https://github.com/Lapdawgg/eventrlens/issues">GitHub issues</a>, or a private message to the author on MQL5.com.</p><p>MetaTrader is a trademark of MetaQuotes Ltd. EventOwl is an independent product, not affiliated with MetaQuotes, any broker or any prop firm named here; firm names only say whose published rules a preset was read from. This site sets no cookies and has no trackers.</p><p>Last updated 2026-11-29.</p></div></footer>
 </body>
 </html>

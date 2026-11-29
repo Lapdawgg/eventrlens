@@ -23,7 +23,7 @@
 
 </head>
 <body class="sub">
-<header><div class="wrap"><a class="brand" href="index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="owl-silver.png"><img src="owl-graphite.png" width="22" height="36" alt=""></picture>EventOwl</a><nav><a href="index.html">Home</a> <a href="formulas.html">Formulas</a> <a href="verify.html">Verify in 5 minutes</a> <a href="faq.html">FAQ</a> <a href="comparison.html">Comparison</a> <a href="guides.html" aria-current="page">Guides</a> <a href="changelog.html">Changelog</a></nav><a class="nav-cta" href="index.html#pro"><span>Be exclusive</span></a></div></header>
+<header><div class="wrap"><a class="brand" href="index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="owl-silver.png"><img src="owl-graphite.png" width="22" height="36" alt=""></picture>EventOwl</a><nav><a href="index.html">Home</a> <a href="formulas.html">Formulas</a> <a href="verify.html">Verify in 5 minutes</a> <a href="faq.html">FAQ</a> <a href="comparison.html">Comparison</a> <a href="guides.html" aria-current="page">Guides</a> <a href="changelog.html">Changelog</a></nav><a class="nav-cta" href="index.html#pro"><span>EventOwl Pro</span></a></div></header>
 <main class="wrap">
 <h1>How to calculate the R multiple of MT5 trades</h1>
 <p>The R multiple of a trade is its net result divided by its initial risk. In MetaTrader 5, the initial risk is the loss the first entry would have made at its stop loss: read the stop loss from the entry deal (<code>DEAL_SL</code>), and ask MetaTrader for the money with <code>OrderCalcProfit</code>. The net result is profit + swap + commission + fee of all deals of the position.</p>
@@ -66,8 +66,8 @@ bool PositionR(const long position_id, double &amp;r)
 <li><strong>Costs belong to the result.</strong> Commission and swap are part of the net result, so a trade closed exactly at its stop loss has an R slightly below -1.</li>
 <li><strong>Breakeven.</strong> Treat a small band around zero, for example between -0.05R and +0.05R, as breakeven, so that rounding does not create wins and losses.</li>
 <li><strong>Netting reversals.</strong> A single deal can close one position and open the opposite one (DEAL_ENTRY_INOUT). Split it into two trades first.</li></ul>
-<p>EventOwl calculates the R multiple of every trade this way and shows which inputs it used for each one.</p>
+<p>EventOwl calculates the R multiple of each trade this way, when the trade has a known stop loss or a 1R rule, and shows which inputs it used.</p>
 </main>
-<footer><div class="wrap"><p>EventOwl and EventOwl Pro 1.00 for MetaTrader 5. A read-only panel. It never opens, changes or closes orders. It describes what already happened and does not forecast.</p><p>Contact: <a href="https://github.com/Lapdawgg/eventrlens/issues">GitHub issues</a>, or a private message to the author on MQL5.com.</p><p>Last updated 2026-11-23.</p></div></footer>
+<footer><div class="wrap"><p>EventOwl and EventOwl Pro 1.00 for MetaTrader 5. A read-only panel. It never opens, changes or closes orders. Its numbers describe what already happened.</p><p>Contact: <a href="https://github.com/Lapdawgg/eventrlens/issues">GitHub issues</a>, or a private message to the author on MQL5.com.</p><p>MetaTrader is a trademark of MetaQuotes Ltd. EventOwl is an independent product, not affiliated with MetaQuotes, any broker or any prop firm named here; firm names only say whose published rules a preset was read from. This site sets no cookies and has no trackers.</p><p>Last updated 2026-11-29.</p></div></footer>
 </body>
 </html>

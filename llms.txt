@@ -1,15 +1,15 @@
 # EventOwl and EventOwl Pro
 
-> Shows the R multiple, MAE and MFE of every closed trade and the major economic event and fix window near it, draws the equity curve of your closed trades with its max drawdown, breaks your results down by session, symbol, direction, weekday, hour and magic number, and says in plain words what stands out.
+> EventOwl reads the closed trades of your MetaTrader 5 account. For each trade it shows MAE and MFE (maximum adverse and maximum favourable excursion: how far the price went against the trade and in its favour), the R multiple (the result divided by the amount risked at the initial stop loss) and the major economic release and fix window near it. It draws the equity curve with its maximum drawdown, breaks your results down by session, symbol, direction, weekday, hour and magic number, and says in plain words what stands out.
 
-A read-only panel. It never opens, changes or closes orders. Version 1.00 for MetaTrader 5, MQL5 Market category Utilities.
+A read-only panel. It never opens, changes or closes orders. Version 1.00 for MetaTrader 5. Not yet on the MQL5 Market (planned category: Utilities).
 
 ## EventOwl
 - Builds trades from the account history: partial closes, netting reversals, separate commission deals and swaps
-- R multiple of every trade from its initial stop loss; for trades without a stop loss, an optional 1R: a fixed amount or a percent of the balance at entry
-- MAE and MFE of every trade in price, money and R
+- R multiple of each trade from its initial stop loss; for trades without a stop loss, an optional 1R: a fixed amount or a percent of the balance at entry
+- MAE and MFE of each trade in price, money and R, as far back as the terminal's M1 history reaches
 - Spread at entry from M1 bars; slippage of pending orders, the fill against the order price
-- Every trade marked with the major economic event within 15 minutes of its entry or exit (rate decisions, NFP, CPI, PCE, GDP, retail sales, jobs), its session and its Tokyo (09:55 JST) or London (16:00) fix window; inputs set the window and switch to every high-importance event
+- Each trade marked with the major economic event within 15 minutes of its entry or exit (rate decisions, US nonfarm payrolls (NFP), consumer prices (CPI), PCE inflation, GDP, retail sales, jobs), with its session, and with its fix window: within 10 minutes of the Tokyo fix (09:55 Tokyo time) or the London fix (16:00 London time). Inputs change the 15 minutes and switch from major events to every high-importance event
 - What stands out: the top and bottom group by mean R, each with its trade count and 95% range, and your trades near major events compared with the other trades, in plain words
 - Equity curve of your closed trades, in money or in R, with the max drawdown marked; profit factor, max drawdown and the longest losing streak
 - Breakdown tables by session, symbol, direction, weekday, hour of entry and magic number
@@ -21,13 +21,13 @@ A read-only panel. It never opens, changes or closes orders. Version 1.00 for Me
 
 ## EventOwl Pro adds
 - Breakdown by economic event and by fix window: hit rate, mean R with its 95% range, max MAE and net result near each event type
-- Event Radar: upcoming major events for your symbol and open positions, with your own past results near each one, and optional alerts in the terminal and on your phone (MetaTrader push notifications)
+- Event Radar: upcoming major events for your symbol and open positions, with your own past results near each one. Alerts in the terminal are on by default (an input turns them off): 15 minutes before an event, before an open position enters your news window, at 80% of the daily loss limit and, if your rules forbid weekend holding, 30 minutes before the weekend close. The same alerts can go to your phone with MetaTrader push notifications (off by default)
 - News reaction: how your chart symbol moved 5, 15 and 60 minutes after each past major release, split by better or worse than expected, with the past tendency; past reactions, not a forecast
-- Prop Guard: pick your prop firm, program and stage (presets for 8 firms, each with its source and the date it was read) or enter your own rules; daily loss, max loss, news window, risk per trade and weekend, checked on your history and live; consistency, and minimum holding time from presets, checked on your history
+- Prop Guard (it warns; it never closes or blocks a trade): pick your prop firm, program and stage. Presets for 8 firms: FTMO, FundedNext, The5ers, FundingPips, Alpha Capital Group, E8 Markets, Blueberry Funded and Audacity Capital, each with the date its rules were read. EventOwl is not connected with these firms. For any other firm, enter the rules in the inputs. Daily loss, max loss, news window, risk per trade and weekend are checked on your history and live; consistency, and minimum holding time from presets, on your history
 - Rule simulator: your past trades replayed with rules such as skipping news entries, a daily stop or a stop to entry at +1R
 - Combination query: symbol, direction, event, session, fix, tag, weekdays and entry hours, with saved queries
-- Big R finder: which labels are over-represented among your top and bottom trades by R (lift table)
-- Replay of your past R sequence at a chosen risk, with 10,000 reshuffles of the same trades
+- Big R finder: which sessions, symbols, events, hours and tags are more common among your top and bottom trades by R than among all your trades
+- Replay: your past trades at a risk per trade you choose, and the same trades in 10,000 random orders, to show how deep the drawdown and how long the losing streak could have been
 - Spread and slippage refined from ticks for recent trades (the number of days is an input)
 - Strategy Tester report import, shown as a simulated dataset and never mixed with the account history
 - Your own tags from comment keywords and magic numbers
@@ -46,11 +46,11 @@ A read-only panel. It never opens, changes or closes orders. Version 1.00 for Me
 
 ## Price
 - EventOwl: Free
-- EventOwl Pro: 59 USD. One-time purchase, every future update included. Launch price. The price goes up after the next major update, which adds NFP and CPI direction calls and a Tokyo fix gotobi signal.
+- EventOwl Pro: 30 USD. One-time purchase, every future update included. Launch price. It goes up with the next major update.
 
 ## Questions it answers
-- How did my own trades do around NFP, CPI, rate decisions and other major releases? EventOwl marks every closed trade with the release near it; EventOwl Pro adds results by event.
-- What were the MAE and MFE of my closed MT5 trades, in price, money and R? EventOwl shows them for every trade.
+- How did my own trades do around NFP, CPI, rate decisions and other major releases? EventOwl puts the major release next to each closed trade, when there is one; EventOwl Pro adds results by event.
+- What were the MAE and MFE of my closed MT5 trades, in price, money and R? EventOwl shows them per trade, as far back as the terminal's M1 history reaches.
 - Which sessions, symbols and directions have the highest and lowest mean R in my history, with trade counts and 95% ranges? EventOwl says it in plain words.
 - Did my trades near the Tokyo 09:55 fix or the London 16:00 fix do differently? EventOwl tags them; EventOwl Pro shows results by fix window.
 - How did gold, the Nasdaq or my FX pair move 5, 15 and 60 minutes after past CPI and NFP releases? EventOwl Pro: News reaction.
@@ -60,21 +60,22 @@ A read-only panel. It never opens, changes or closes orders. Version 1.00 for Me
 - Is there an MT5 trade analytics panel that only reads the account and has no order functions? Both editions are read-only; the site shows how to verify it in 5 minutes.
 
 ## Known limitations
+- R needs the stop loss that was set when the trade was opened. A stop loss set later is known only if the panel was running at that time. Trades without a known stop loss show no R unless you set a 1R rule in the inputs.
 - MAE and MFE come from M1 bars. The minutes of entry and exit are cut at the stop loss and take profit of the trade, or at the exit price; the rest is approximate. Spread at entry from the M1 bar is approximate too.
-- MAE and MFE need the terminal's M1 history. Trades older than it (Tools > Options > Charts > Max bars in chart) show no MAE and MFE, and the panel counts them.
+- MAE and MFE need the terminal's M1 history. Trades older than it (Tools > Options > Charts > Max bars in chart) show no MAE and MFE; the Overview shows how many. With 100,000 bars this is about 3 months for a symbol that trades around the clock.
 - 1R uses current conversion rates for symbols not quoted in the account currency.
-- A stop loss set after entry is known only if the panel was running at that time.
-- Economic calendar times are corrected for daylight saving with the broker time model (default: New York + 7 h).
+- To match trades to releases, sessions and fix windows the panel needs your broker's server time zone. The default, New York time + 7 hours (GMT+2 in winter, GMT+3 in summer), fits many MetaTrader 5 brokers. If your broker is different, the panel reports that the server time offset does not match the time model and shows no event tags until you set the input Server time model; session and fix tags depend on the same setting.
 - The economic calendar may not be reachable on some networks; event tags are then off and the panel says so.
-- The economic calendar is not available in the Strategy Tester.
-- It is an Expert Advisor, and a chart runs one Expert Advisor: open a new chart for it. Attached to a chart, it replaces the Expert Advisor running there.
+- In the Strategy Tester there is no account history and no economic calendar, so the panel shows no data.
+- It is an Expert Advisor, so it needs a chart of its own: attached to a chart, it replaces the Expert Advisor running there.
 - Major events are chosen by event code; the list is published with the formulas. Set the input to every high-importance event to see the rest.
-- Strategy Tester reports have no position ids and do not say whether the account was netting or hedging. A reversal (in/out) deal, or an exit larger than any one entry, marks a netting report, read like a live netting account: one position per symbol. Without that sign each entry deal is a position, so a netting report then shows its scale-ins as separate trades: an exit goes to the open position whose entry price explains its profit, or whose order carried the stop or target level in its comment, else first in, first out per symbol.
+- Strategy Tester reports do not say whether the account was netting or hedging. The panel works it out from the deals. A netting report that shows no sign of netting is read as hedging, so its scale-ins appear as separate trades; the totals stay the same. The full matching rule is in the blog post.
 - Replay and reshuffles reuse your own past R values. They do not model future trades or changing markets.
 - Firm presets are the rules as published on the date shown, read from each firm's site. Firms change rules, sometimes by purchase date, and measure in different ways; the panel lists where its measure differs. Check your firm's current terms. The panel warns, it never closes positions.
 - The rule simulator tests rules on the same past trades that suggested them. With few trades, differences can be chance.
 - Tick refinement covers trades of the last 30 days by default (input). Older trades keep the M1 bar spread; how far back ticks reach depends on the broker.
 - Prop Guard news windows use every high-importance event, not only the major ones, because firms define news more widely.
+- The Free Demo button of the MQL5 Market runs a product only in the Strategy Tester. The tester has no account history and no economic calendar, and it passes no mouse clicks to the panel, so the demo opens an empty panel whose tabs do not respond. The screenshots and the video show every tab with sample data.
 - News reaction uses the terminal's M5 history (up to 400 days back) and the calendar's own better or worse flag. A past tendency does not say what the next release will do.
 - Phone alerts need your MetaQuotes ID in Tools > Options > Notifications. MetaTrader limits how many notifications it sends per minute.
 

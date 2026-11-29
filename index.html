@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EventOwl: see how your MT5 trades do around the news</title>
-<meta name="description" content="Read-only MT5 panel: the R, MAE and MFE of every closed trade, with the economic release and fix window near it. EventOwl Pro adds results by event.">
+<meta name="description" content="Read-only MT5 panel: the R, MAE and MFE of your closed trades, each with the economic release and fix window near it. EventOwl Pro adds results by event.">
 <link rel="canonical" href="https://lapdawgg.github.io/eventrlens/">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EventOwl">
 <meta property="og:title" content="EventOwl: see how your MT5 trades do around the news">
-<meta property="og:description" content="Read-only MT5 panel: the R, MAE and MFE of every closed trade, with the economic release and fix window near it. EventOwl Pro adds results by event.">
+<meta property="og:description" content="Read-only MT5 panel: the R, MAE and MFE of your closed trades, each with the economic release and fix window near it. EventOwl Pro adds results by event.">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://lapdawgg.github.io/eventrlens/">
 <meta property="og:image" content="https://lapdawgg.github.io/eventrlens/og.png">
@@ -20,23 +20,24 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="EventOwl: Your MT5 trades, broken down by economic event, session and fix window.">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"EventOwl","applicationCategory":"FinanceApplication","operatingSystem":"Windows","softwareRequirements":"MetaTrader 5","softwareVersion":"1.00","description":"Shows the R multiple, MAE and MFE of every closed trade and the major economic event and fix window near it, draws the equity curve of your closed trades with its max drawdown, breaks your results down by session, symbol, direction, weekday, hour and magic number, and says in plain words what stands out.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://lapdawgg.github.io/eventrlens/og.png","featureList":["Builds trades from the account history: partial closes, netting reversals, separate commission deals and swaps","R multiple of every trade from its initial stop loss; for trades without a stop loss, an optional 1R: a fixed amount or a percent of the balance at entry","MAE and MFE of every trade in price, money and R","Spread at entry from M1 bars; slippage of pending orders, the fill against the order price","Every trade marked with the major economic event within 15 minutes of its entry or exit (rate decisions, NFP, CPI, PCE, GDP, retail sales, jobs), its session and its Tokyo (09:55 JST) or London (16:00) fix window; inputs set the window and switch to every high-importance event","What stands out: the top and bottom group by mean R, each with its trade count and 95% range, and your trades near major events compared with the other trades, in plain words","Equity curve of your closed trades, in money or in R, with the max drawdown marked; profit factor, max drawdown and the longest losing streak","Breakdown tables by session, symbol, direction, weekday, hour of entry and magic number","Period filter for the Overview, the trade list and the Breakdown tables: all time, this year, the last 90 or 30 days","Trade list with every input of every calculation","Audit CSV export of every input and result","Export for phone: one HTML file with the Overview numbers, the equity curve, What stands out, the breakdown tables and the last 50 trades, laid out for a phone screen. No scripts or links, and no account number or name unless an input adds them; copy the file to your phone in any way you like","Reconcile view: totals compared with the account balance"],"screenshot":["https://lapdawgg.github.io/eventrlens/shot-trade.webp","https://lapdawgg.github.io/eventrlens/shot-overview.webp"]},{"@type":"SoftwareApplication","name":"EventOwl Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","softwareRequirements":"MetaTrader 5","softwareVersion":"1.00","description":"Breaks down your own closed trades by economic event, fix window, session, symbol, direction, weekday, hour, magic number and your own tags. Adds an event radar with your own past results, the past reaction of your symbol to each major release, a prop firm rule guard, a rule simulator, a combination query, a Big R finder and Strategy Tester report import.","offers":{"@type":"Offer","price":"59","priceCurrency":"USD"},"image":"https://lapdawgg.github.io/eventrlens/og.png","featureList":["Breakdown by economic event and by fix window: hit rate, mean R with its 95% range, max MAE and net result near each event type","Event Radar: upcoming major events for your symbol and open positions, with your own past results near each one, and optional alerts in the terminal and on your phone (MetaTrader push notifications)","News reaction: how your chart symbol moved 5, 15 and 60 minutes after each past major release, split by better or worse than expected, with the past tendency; past reactions, not a forecast","Prop Guard: pick your prop firm, program and stage (presets for 8 firms, each with its source and the date it was read) or enter your own rules; daily loss, max loss, news window, risk per trade and weekend, checked on your history and live; consistency, and minimum holding time from presets, checked on your history","Rule simulator: your past trades replayed with rules such as skipping news entries, a daily stop or a stop to entry at +1R","Combination query: symbol, direction, event, session, fix, tag, weekdays and entry hours, with saved queries","Big R finder: which labels are over-represented among your top and bottom trades by R (lift table)","Replay of your past R sequence at a chosen risk, with 10,000 reshuffles of the same trades","Spread and slippage refined from ticks for recent trades (the number of days is an input)","Strategy Tester report import, shown as a simulated dataset and never mixed with the account history","Your own tags from comment keywords and magic numbers","Share card: a PNG of a query result without account number, broker or money amounts","Also included: the trade list with R, MAE and MFE, event, session and fix tags, the equity curve with max drawdown and profit factor, the period filter, What stands out, the session, symbol, direction, weekday, hour and magic number breakdowns, the audit CSV, Export for phone (one HTML file for your phone, with the event and fix tables too) and Reconcile"],"screenshot":["https://lapdawgg.github.io/eventrlens/shot-events.webp","https://lapdawgg.github.io/eventrlens/shot-reaction.webp","https://lapdawgg.github.io/eventrlens/shot-radar.webp","https://lapdawgg.github.io/eventrlens/shot-prop.webp"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"EventOwl","applicationCategory":"FinanceApplication","operatingSystem":"Windows","softwareRequirements":"MetaTrader 5","softwareVersion":"1.00","description":"EventOwl reads the closed trades of your MetaTrader 5 account. For each trade it shows MAE and MFE (maximum adverse and maximum favourable excursion: how far the price went against the trade and in its favour), the R multiple (the result divided by the amount risked at the initial stop loss) and the major economic release and fix window near it. It draws the equity curve with its maximum drawdown, breaks your results down by session, symbol, direction, weekday, hour and magic number, and says in plain words what stands out.","image":"https://lapdawgg.github.io/eventrlens/og.png","featureList":["Builds trades from the account history: partial closes, netting reversals, separate commission deals and swaps","R multiple of each trade from its initial stop loss; for trades without a stop loss, an optional 1R: a fixed amount or a percent of the balance at entry","MAE and MFE of each trade in price, money and R, as far back as the terminal\u0027s M1 history reaches","Spread at entry from M1 bars; slippage of pending orders, the fill against the order price","Each trade marked with the major economic event within 15 minutes of its entry or exit (rate decisions, US nonfarm payrolls (NFP), consumer prices (CPI), PCE inflation, GDP, retail sales, jobs), with its session, and with its fix window: within 10 minutes of the Tokyo fix (09:55 Tokyo time) or the London fix (16:00 London time). Inputs change the 15 minutes and switch from major events to every high-importance event","What stands out: the top and bottom group by mean R, each with its trade count and 95% range, and your trades near major events compared with the other trades, in plain words","Equity curve of your closed trades, in money or in R, with the max drawdown marked; profit factor, max drawdown and the longest losing streak","Breakdown tables by session, symbol, direction, weekday, hour of entry and magic number","Period filter for the Overview, the trade list and the Breakdown tables: all time, this year, the last 90 or 30 days","Trade list with every input of every calculation","Audit CSV export of every input and result","Export for phone: one HTML file with the Overview numbers, the equity curve, What stands out, the breakdown tables and the last 50 trades, laid out for a phone screen. No scripts or links, and no account number or name unless an input adds them; copy the file to your phone in any way you like","Reconcile view: totals compared with the account balance"],"screenshot":["https://lapdawgg.github.io/eventrlens/shot-trade.webp","https://lapdawgg.github.io/eventrlens/shot-overview.webp"]},{"@type":"SoftwareApplication","name":"EventOwl Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","softwareRequirements":"MetaTrader 5","softwareVersion":"1.00","description":"EventOwl Pro breaks down your own closed trades by economic event, fix window, session, symbol, direction, weekday, hour, magic number and your own tags, with the R multiple (the result divided by the amount risked at the initial stop loss), MAE and MFE (maximum adverse and maximum favourable excursion) of each trade. It also has an event radar with your own past results, the past reaction of your symbol to each major release, a prop firm rule guard, a rule simulator, a combination query, a Big R finder and Strategy Tester report import.","image":"https://lapdawgg.github.io/eventrlens/og.png","featureList":["Breakdown by economic event and by fix window: hit rate, mean R with its 95% range, max MAE and net result near each event type","Event Radar: upcoming major events for your symbol and open positions, with your own past results near each one. Alerts in the terminal are on by default (an input turns them off): 15 minutes before an event, before an open position enters your news window, at 80% of the daily loss limit and, if your rules forbid weekend holding, 30 minutes before the weekend close. The same alerts can go to your phone with MetaTrader push notifications (off by default)","News reaction: how your chart symbol moved 5, 15 and 60 minutes after each past major release, split by better or worse than expected, with the past tendency; past reactions, not a forecast","Prop Guard (it warns; it never closes or blocks a trade): pick your prop firm, program and stage. Presets for 8 firms: FTMO, FundedNext, The5ers, FundingPips, Alpha Capital Group, E8 Markets, Blueberry Funded and Audacity Capital, each with the date its rules were read. EventOwl is not connected with these firms. For any other firm, enter the rules in the inputs. Daily loss, max loss, news window, risk per trade and weekend are checked on your history and live; consistency, and minimum holding time from presets, on your history","Rule simulator: your past trades replayed with rules such as skipping news entries, a daily stop or a stop to entry at +1R","Combination query: symbol, direction, event, session, fix, tag, weekdays and entry hours, with saved queries","Big R finder: which sessions, symbols, events, hours and tags are more common among your top and bottom trades by R than among all your trades","Replay: your past trades at a risk per trade you choose, and the same trades in 10,000 random orders, to show how deep the drawdown and how long the losing streak could have been","Spread and slippage refined from ticks for recent trades (the number of days is an input)","Strategy Tester report import, shown as a simulated dataset and never mixed with the account history","Your own tags from comment keywords and magic numbers","Share card: a PNG of a query result without account number, broker or money amounts","Also included: the trade list with R, MAE and MFE, event, session and fix tags, the equity curve with max drawdown and profit factor, the period filter, What stands out, the session, symbol, direction, weekday, hour and magic number breakdowns, the audit CSV, Export for phone (one HTML file for your phone, with the event and fix tables too) and Reconcile"],"screenshot":["https://lapdawgg.github.io/eventrlens/shot-events.webp","https://lapdawgg.github.io/eventrlens/shot-reaction.webp","https://lapdawgg.github.io/eventrlens/shot-radar.webp","https://lapdawgg.github.io/eventrlens/shot-prop.webp"]}]}</script>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="owl-silver.png"><img src="owl-graphite.png" width="22" height="36" alt=""></picture>EventOwl</a><nav><a href="index.html" aria-current="page">Home</a> <a href="formulas.html">Formulas</a> <a href="verify.html">Verify in 5 minutes</a> <a href="faq.html">FAQ</a> <a href="comparison.html">Comparison</a> <a href="guides.html">Guides</a> <a href="changelog.html">Changelog</a></nav><a class="nav-cta" href="index.html#pro"><span>Be exclusive</span></a></div></header>
+<header><div class="wrap"><a class="brand" href="index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="owl-silver.png"><img src="owl-graphite.png" width="22" height="36" alt=""></picture>EventOwl</a><nav><a href="index.html" aria-current="page">Home</a> <a href="formulas.html">Formulas</a> <a href="verify.html">Verify in 5 minutes</a> <a href="faq.html">FAQ</a> <a href="comparison.html">Comparison</a> <a href="guides.html">Guides</a> <a href="changelog.html">Changelog</a></nav><a class="nav-cta" href="index.html#pro"><span>EventOwl Pro</span></a></div></header>
 <main class="home">
 <section class="hero">
 <div class="wrap">
-<p class="status-pill"><span class="dot"></span>Active <span class="sep">&middot;</span> v1.00 <span class="sep">&middot;</span> updated 23 Nov 2026</p>
+<p class="status-pill"><span class="dot"></span>Pre-release <span class="sep">&middot;</span> v1.00 <span class="sep">&middot;</span> updated 29 Nov 2026</p>
 <p class="eyebrow">For MetaTrader 5. Read-only.</p>
 <h1>See how your trades do around the news.</h1>
-<p class="lead">EventOwl marks every closed trade with the major economic release near it and shows its R, MAE and MFE.</p>
-<p class="cta"><a class="btn exclusive" href="#pro"><span>Be exclusive: get Pro</span></a> <a class="btn" href="#free-and-pro">Compare Free and Pro</a></p>
+<p class="lead">EventOwl puts the major economic release next to each closed trade and shows its R, MAE and MFE.</p>
+<p class="cta"><a class="btn" href="#free-and-pro">Compare Free and Pro</a> <a class="btn exclusive" href="#pro"><span>See EventOwl Pro</span></a></p>
 <figure class="trailer">
 <picture>
-<img src="trailer.webp" width="960" height="540" fetchpriority="high" alt="The EventOwl panel: closed trades with the economic release near each one">
+<img src="trailer.webp" width="960" height="540" fetchpriority="high" alt="The EventOwl Pro panel: closed trades with the economic release near each one">
 </picture>
 </figure>
+<p class="note trailer-note">Shown: EventOwl Pro, with sample data.</p>
 </div>
 </section>
 <section class="band film-band" id="film">
@@ -45,7 +46,7 @@
 <video controls preload="none" playsinline poster="film-poster.jpg" width="1280" height="720">
 <source src="film.mp4" type="video/mp4">
 </video>
-<figcaption>EventOwl in one minute. Panel shots use sample data; past results, not forecasts.</figcaption>
+<figcaption>EventOwl and EventOwl Pro in one minute. Results by event, News reaction, Event Radar, the rule simulator and Prop Guard are in EventOwl Pro. Panel shots use sample data; past results, not forecasts.</figcaption>
 </figure>
 </div>
 </section>
@@ -53,19 +54,20 @@
 <div class="wrap">
 <div class="section-head">
 <p class="eyebrow">EventOwl Pro</p>
-<h2>Be exclusive.</h2>
-<p class="lead">Review your news trades the way a trading desk does: every trade with its release, every prop rule with its source.</p>
+<h2>Built for news and prop traders.</h2>
+<p class="lead">Your trades one release at a time, your prop firm's rules with the date they were read.</p>
 </div>
 <div class="pro-grid">
-<article class="pro-tile"><span class="pro-ico"><svg viewBox="0 0 24 24" width="22" height="22" role="presentation" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m8.5 14.5 2.2 2.2 4.8-4.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Your record, release by release.</h3><p>Hit rate, mean R and net result near every NFP, CPI and rate decision, from your own trades. Major releases are picked one by one by event code, not by a loose importance flag.</p></article>
-<article class="pro-tile"><span class="pro-ico"><svg viewBox="0 0 24 24" width="22" height="22" role="presentation" focusable="false"><path d="M3.5 17.5 9 12l3.5 3.5 8-8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7.5h5.5V13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>How price moved after each release.</h3><p>Gold, indices or your pair 5, 15 and 60 minutes after every past release, up to 400 days back, split by better or worse than expected.</p></article>
-<article class="pro-tile"><span class="pro-ico"><svg viewBox="0 0 24 24" width="22" height="22" role="presentation" focusable="false"><path d="M12 3.2 19 6v5.4c0 4.4-2.9 7.9-7 9.4-4.1-1.5-7-5-7-9.4V6l7-2.8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.8 12.2 2.2 2.2 4.4-4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Your prop firm in one click.</h3><p>Pick FTMO, FundedNext, The5ers or five more firms, the program and the stage, and the rules load with their source and date. See your daily loss room live, get a warning at 80% of the limit, and see every trade in a news window. No more digging through rule pages.</p></article>
-<article class="pro-tile"><span class="pro-ico"><svg viewBox="0 0 24 24" width="22" height="22" role="presentation" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 12 18 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg></span><h3>Ready before the release.</h3><p>Event Radar lists the next releases for your symbol, with your own past results near each one and alerts in MetaTrader and on your phone.</p></article>
+<article class="pro-tile"><span class="pro-ico"><svg viewBox="0 0 24 24" width="22" height="22" role="presentation" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m8.5 14.5 2.2 2.2 4.8-4.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Your record, release by release.</h3><p>Hit rate, mean R and net result near NFP, CPI and rate decisions, from your own trades. Major releases are picked one by one by event code, not by a loose importance flag.</p></article>
+<article class="pro-tile"><span class="pro-ico"><svg viewBox="0 0 24 24" width="22" height="22" role="presentation" focusable="false"><path d="M3.5 17.5 9 12l3.5 3.5 8-8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7.5h5.5V13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>How price moved after each release.</h3><p>Gold, indices or your pair 5, 15 and 60 minutes after each past major release, up to 400 days back, split by better or worse than expected.</p></article>
+<article class="pro-tile"><span class="pro-ico"><svg viewBox="0 0 24 24" width="22" height="22" role="presentation" focusable="false"><path d="M12 3.2 19 6v5.4c0 4.4-2.9 7.9-7 9.4-4.1-1.5-7-5-7-9.4V6l7-2.8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.8 12.2 2.2 2.2 4.4-4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Your prop firm's rules, built in.</h3><p>Pick FTMO, FundedNext, The5ers or five more firms, then the program and the stage: the published rules load with the firm's name and the date they were read, and notes say where the firm measures differently or a value could not be confirmed. See your daily loss room live, get a warning at 80% of the limit, and see every trade in a news window. Firms change their terms: check yours.</p></article>
+<article class="pro-tile"><span class="pro-ico"><svg viewBox="0 0 24 24" width="22" height="22" role="presentation" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 12 18 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg></span><h3>Ready before the release.</h3><p>Event Radar lists the next releases for your symbol, with your own past results near each one. Alerts in MetaTrader, and on your phone if you turn that on.</p></article>
 </div>
 <div class="launch">
-<p class="price-change">Launch price. The price goes up after the next major update, which adds NFP and CPI direction calls and a Tokyo fix gotobi signal.</p>
-<p class="launch-price"><strong>59 USD</strong><span>One-time purchase, every future update included.</span></p>
+<p class="price-change">Launch price. It goes up with the next major update.</p>
+<p class="launch-price"><strong>30 USD</strong><span>One-time purchase, every future update included.</span></p>
 <p class="cta"><span class="btn exclusive soon"><span>Coming soon to the MQL5 Market</span></span></p>
+<p class="note center">New product: version 1.00, no reviews yet. Start with the free edition and check its numbers on your own account.</p>
 </div>
 </div>
 </section>
@@ -74,13 +76,13 @@
 <div class="section-head">
 <p class="eyebrow">Roadmap</p>
 <h2>What should we build next?</h2>
-<p class="lead">The next major update brings NFP and CPI direction calls and a Tokyo fix gotobi signal. Vote on what comes after it: one vote per person, a thumbs-up on GitHub.</p>
+<p class="lead">Planned for the next major update, and ideas open for votes: one vote per person, a thumbs-up on GitHub.</p>
 <p class="cta"><a class="btn primary" href="https://github.com/Lapdawgg/eventrlens/issues?q=is%3Aissue+is%3Aopen+label%3Avote+sort%3Areactions-%2B1-desc">Vote on GitHub</a></p>
 </div>
 <div class="roadmap">
-<div class="rm-item rm-next rm-feature"><p class="rm-chips"><span class="chip chip-next">Next major update</span><span class="chip chip-ed">Pro</span></p><h3>NFP and CPI direction calls</h3><p>An up or down call for each NFP and CPI release, in the panel before the release, with the record of every call since launch.</p><p class="note">Direction only: no entry, stop or target. The panel never places an order. Opt-in. Needs internet access.</p></div>
-<div class="rm-item rm-next rm-feature"><p class="rm-chips"><span class="chip chip-next">Next major update</span><span class="chip chip-ed">Pro</span></p><h3>Tokyo fix gotobi signal</h3><p>On gotobi days, an up or down signal for USDJPY before the 09:55 JST Tokyo fix, with the record of every signal since launch.</p><p class="note">Signal only: no entry, stop or target. The panel never places an order.</p></div>
-<div class="rm-item rm-next"><p class="rm-chips"><span class="chip chip-next">Next major update</span><span class="chip chip-ed">Pro</span></p><h3>NFP and CPI history</h3><p>Past moves after NFP and CPI, plus a swing-stop rule to test.</p><p class="note">Past data, not a forecast.</p></div>
+<div class="rm-item rm-next"><p class="rm-chips"><span class="chip chip-next">Next major update</span><span class="chip chip-ed">Pro</span></p><h3>NFP and CPI direction calls</h3><p>An up or down call for NFP and CPI releases from an outside source that the panel names, shown before the release when that source publishes one. Next to it, a log of every call the panel has shown since the feature's first release, hits and misses alike.</p><p class="note">Not our own call and not advice. Direction only: no entry, stop or target. The panel never places an order. Opt-in and off by default. Needs internet access (WebRequest), which version 1.00 does not use.</p></div>
+<div class="rm-item rm-next"><p class="rm-chips"><span class="chip chip-next">Next major update</span><span class="chip chip-ed">Pro</span></p><h3>Tokyo fix gotobi signal</h3><p>On gotobi days, an up or down signal for USDJPY before the 09:55 Tokyo fix, with a log of every signal shown since the feature's first release.</p><p class="note">Signal only: no entry, stop or target. The panel never places an order.</p></div>
+<div class="rm-item rm-next"><p class="rm-chips"><span class="chip chip-next">Next major update</span><span class="chip chip-ed">Pro</span></p><h3>Swing-stop rule test for NFP and CPI</h3><p>A swing-stop rule to test on past NFP and CPI releases, on top of today's News reaction.</p><p class="note">Past data, not a forecast.</p></div>
 <div class="rm-item rm-vote"><p class="rm-chips"><span class="chip chip-vote">Open for votes</span><span class="chip chip-ed">Pro</span></p><h3>Spread and slippage around news</h3><p>How wide your broker's spread got and how far your fills slipped around each release, from your own trades.</p><p class="note">Measured on your history.</p><a class="rm-votebtn" href="https://github.com/Lapdawgg/eventrlens/issues/2" aria-label="Vote for Spread and slippage around news on GitHub"><svg viewBox="0 0 16 16" width="14" height="14" role="presentation" focusable="false"><path fill="currentColor" d="M6.5 1.5c.6-.6 1.7-.2 1.7.7v3.3h4.1c1 0 1.8.9 1.6 1.9l-.9 5c-.2.9-.9 1.5-1.8 1.5H5V6.6l1.5-5.1ZM1.5 6.5h2V14h-2a.5.5 0 0 1-.5-.5v-6.5c0-.3.2-.5.5-.5Z"/></svg><span>Vote</span></a></div>
 <div class="rm-item rm-vote"><p class="rm-chips"><span class="chip chip-vote">Open for votes</span><span class="chip chip-ed">Pro</span></p><h3>Telegram alerts</h3><p>The panel's alerts in your own Telegram chat.</p><p class="note">Opt-in. Needs internet access.</p><a class="rm-votebtn" href="https://github.com/Lapdawgg/eventrlens/issues/3" aria-label="Vote for Telegram alerts on GitHub"><svg viewBox="0 0 16 16" width="14" height="14" role="presentation" focusable="false"><path fill="currentColor" d="M6.5 1.5c.6-.6 1.7-.2 1.7.7v3.3h4.1c1 0 1.8.9 1.6 1.9l-.9 5c-.2.9-.9 1.5-1.8 1.5H5V6.6l1.5-5.1ZM1.5 6.5h2V14h-2a.5.5 0 0 1-.5-.5v-6.5c0-.3.2-.5.5-.5Z"/></svg><span>Vote</span></a></div>
 <div class="rm-item rm-vote"><p class="rm-chips"><span class="chip chip-vote">Open for votes</span><span class="chip chip-ed">Pro</span></p><h3>Several prop accounts in one view</h3><p>Room left to the daily and max loss limits of all your prop accounts on one screen.</p><a class="rm-votebtn" href="https://github.com/Lapdawgg/eventrlens/issues/4" aria-label="Vote for Several prop accounts in one view on GitHub"><svg viewBox="0 0 16 16" width="14" height="14" role="presentation" focusable="false"><path fill="currentColor" d="M6.5 1.5c.6-.6 1.7-.2 1.7.7v3.3h4.1c1 0 1.8.9 1.6 1.9l-.9 5c-.2.9-.9 1.5-1.8 1.5H5V6.6l1.5-5.1ZM1.5 6.5h2V14h-2a.5.5 0 0 1-.5-.5v-6.5c0-.3.2-.5.5-.5Z"/></svg><span>Vote</span></a></div>
@@ -100,7 +102,7 @@
 <a class="shot-link" href="shot-trade.webp"><img src="shot-trade.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Trade detail window with entry, exit, initial stop loss, 1R, R multiple, MAE, MFE, spread, session and fix window"></a>
 <div class="card-body">
 <p class="chip chip-free">Free</p>
-<h3>Every trade, with the news next to it</h3>
+<h3>Each trade, with the news next to it</h3>
 <p>R, MAE, MFE and spread, with the release, session and fix window near each trade.</p>
 </div>
 </article>
@@ -152,12 +154,12 @@
 <div class="wrap narrow">
 <div class="section-head">
 <h2 id="free-and-pro">Free and Pro.</h2>
-<p class="lead">EventOwl shows every trade. EventOwl Pro adds results by event and the tools around them.</p>
+<p class="lead">EventOwl shows each trade with its numbers. EventOwl Pro adds results by event and the tools around them.</p>
 </div>
 <div class="table compare"><table>
 <thead><tr><th>Feature</th><th>EventOwl</th><th>EventOwl Pro</th></tr></thead>
 <tbody>
-<tr><td>R, MAE and MFE of every trade</td><td><span class="yes">&#10003;</span></td><td><span class="yes">&#10003;</span></td></tr>
+<tr><td>R, MAE and MFE per trade</td><td><span class="yes">&#10003;</span></td><td><span class="yes">&#10003;</span></td></tr>
 <tr><td>Equity curve, max drawdown and profit factor</td><td><span class="yes">&#10003;</span></td><td><span class="yes">&#10003;</span></td></tr>
 <tr><td>Results by session, symbol, weekday, hour and magic number</td><td><span class="yes">&#10003;</span></td><td><span class="yes">&#10003;</span></td></tr>
 <tr><td>Event, session and fix window tags</td><td><span class="yes">&#10003;</span></td><td><span class="yes">&#10003;</span></td></tr>
@@ -171,7 +173,7 @@
 </tbody></table></div>
 <p class="note">Pro also has the Big R finder, replay, spread and slippage from ticks, Strategy Tester report import, your own tags and share cards.</p>
 <div class="price">
-<p><strong>EventOwl:</strong> Free. <strong>EventOwl Pro:</strong> 59 USD. One-time purchase, every future update included. Both will be available on the MQL5 Market; the links are added here when they are published. <a href="comparison.html">How it compares with other tools</a>.</p>
+<p><strong>EventOwl:</strong> Free. <strong>EventOwl Pro:</strong> 30 USD. One-time purchase, every future update included. Both will be available on the MQL5 Market; the links are added here when they are published. <a href="comparison.html">How it compares with other tools</a>.</p>
 </div>
 </div>
 </section>
@@ -182,9 +184,9 @@
 </div>
 <ul class="trust">
 <li class="t-orders"><strong>Never sends orders</strong><span>It works with Algo Trading off.</span></li>
-<li class="t-net"><strong>No WebRequest, sockets or DLLs</strong><span>A script checks the code before every build.</span></li>
+<li class="t-net"><strong>No WebRequest, sockets or DLLs in version 1.00</strong><span>A script checks the code before every build.</span></li>
 <li class="t-csv"><strong>Every number in an audit CSV</strong><span>Recompute any value yourself.</span></li>
-<li class="t-past"><strong>Describes, never forecasts</strong><span>Every number comes from past data. No price predictions.</span></li>
+<li class="t-past"><strong>Version 1.00 describes, it does not forecast</strong><span>Every number comes from past data. The direction calls on the roadmap are a separate, opt-in part of a later EventOwl Pro update.</span></li>
 </ul>
 <p class="cta center"><a class="btn" href="verify.html">Verify it in 5 minutes</a></p>
 </div>
@@ -199,10 +201,10 @@
 <summary>Everything in EventOwl</summary>
 <div class="details-body">
 <ul><li>Builds trades from the account history: partial closes, netting reversals, separate commission deals and swaps</li>
-<li>R multiple of every trade from its initial stop loss; for trades without a stop loss, an optional 1R: a fixed amount or a percent of the balance at entry</li>
-<li>MAE and MFE of every trade in price, money and R</li>
+<li>R multiple of each trade from its initial stop loss; for trades without a stop loss, an optional 1R: a fixed amount or a percent of the balance at entry</li>
+<li>MAE and MFE of each trade in price, money and R, as far back as the terminal's M1 history reaches</li>
 <li>Spread at entry from M1 bars; slippage of pending orders, the fill against the order price</li>
-<li>Every trade marked with the major economic event within 15 minutes of its entry or exit (rate decisions, NFP, CPI, PCE, GDP, retail sales, jobs), its session and its Tokyo (09:55 JST) or London (16:00) fix window; inputs set the window and switch to every high-importance event</li>
+<li>Each trade marked with the major economic event within 15 minutes of its entry or exit (rate decisions, US nonfarm payrolls (NFP), consumer prices (CPI), PCE inflation, GDP, retail sales, jobs), with its session, and with its fix window: within 10 minutes of the Tokyo fix (09:55 Tokyo time) or the London fix (16:00 London time). Inputs change the 15 minutes and switch from major events to every high-importance event</li>
 <li>What stands out: the top and bottom group by mean R, each with its trade count and 95% range, and your trades near major events compared with the other trades, in plain words</li>
 <li>Equity curve of your closed trades, in money or in R, with the max drawdown marked; profit factor, max drawdown and the longest losing streak</li>
 <li>Breakdown tables by session, symbol, direction, weekday, hour of entry and magic number</li>
@@ -217,13 +219,13 @@
 <summary>Everything in EventOwl Pro</summary>
 <div class="details-body">
 <ul><li>Breakdown by economic event and by fix window: hit rate, mean R with its 95% range, max MAE and net result near each event type</li>
-<li>Event Radar: upcoming major events for your symbol and open positions, with your own past results near each one, and optional alerts in the terminal and on your phone (MetaTrader push notifications)</li>
+<li>Event Radar: upcoming major events for your symbol and open positions, with your own past results near each one. Alerts in the terminal are on by default (an input turns them off): 15 minutes before an event, before an open position enters your news window, at 80% of the daily loss limit and, if your rules forbid weekend holding, 30 minutes before the weekend close. The same alerts can go to your phone with MetaTrader push notifications (off by default)</li>
 <li>News reaction: how your chart symbol moved 5, 15 and 60 minutes after each past major release, split by better or worse than expected, with the past tendency; past reactions, not a forecast</li>
-<li>Prop Guard: pick your prop firm, program and stage (presets for 8 firms, each with its source and the date it was read) or enter your own rules; daily loss, max loss, news window, risk per trade and weekend, checked on your history and live; consistency, and minimum holding time from presets, checked on your history</li>
+<li>Prop Guard (it warns; it never closes or blocks a trade): pick your prop firm, program and stage. Presets for 8 firms: FTMO, FundedNext, The5ers, FundingPips, Alpha Capital Group, E8 Markets, Blueberry Funded and Audacity Capital, each with the date its rules were read. EventOwl is not connected with these firms. For any other firm, enter the rules in the inputs. Daily loss, max loss, news window, risk per trade and weekend are checked on your history and live; consistency, and minimum holding time from presets, on your history</li>
 <li>Rule simulator: your past trades replayed with rules such as skipping news entries, a daily stop or a stop to entry at +1R</li>
 <li>Combination query: symbol, direction, event, session, fix, tag, weekdays and entry hours, with saved queries</li>
-<li>Big R finder: which labels are over-represented among your top and bottom trades by R (lift table)</li>
-<li>Replay of your past R sequence at a chosen risk, with 10,000 reshuffles of the same trades</li>
+<li>Big R finder: which sessions, symbols, events, hours and tags are more common among your top and bottom trades by R than among all your trades</li>
+<li>Replay: your past trades at a risk per trade you choose, and the same trades in 10,000 random orders, to show how deep the drawdown and how long the losing streak could have been</li>
 <li>Spread and slippage refined from ticks for recent trades (the number of days is an input)</li>
 <li>Strategy Tester report import, shown as a simulated dataset and never mixed with the account history</li>
 <li>Your own tags from comment keywords and magic numbers</li>
@@ -238,25 +240,25 @@
 <ul><li>Does not open, change or close orders or positions. The source code contains no trade functions.</li>
 <li>Does not use WebRequest, sockets or DLLs, and opens no connection of its own. The economic calendar comes through the terminal's own connection.</li>
 <li>Does not forecast. Every number describes past trades.</li>
-<li>Does not collect personal data. It writes only to MQL5 &gt; Files &gt; EventOwl: your display settings, an SL journal of positions opened while the panel runs, and the exports you ask for: the audit CSV and the HTML report for your phone.</li></ul>
+<li>Does not collect personal data. It writes only to MQL5 &gt; Files &gt; EventOwl: your display settings, a record of the stop loss of positions opened while the panel runs, and the exports you ask for: the audit CSV and the HTML report for your phone.</li></ul>
 <h3>EventOwl Pro</h3>
 <ul><li>Does not open, change or close orders or positions. The source code contains no trade functions.</li>
 <li>Does not use WebRequest, sockets or DLLs, and opens no connection of its own. The economic calendar comes through the terminal's own connection. Phone alerts are optional and off by default; when you turn them on, MetaTrader sends them with its own push notifications.</li>
 <li>Does not forecast. Every number describes past trades, past market moves or the current account state.</li>
-<li>Does not collect personal data. It writes only to MQL5 &gt; Files &gt; EventOwl: your display settings, your firm preset choice, an SL journal of positions opened while the panel runs, and the files you ask for: CSV exports, HTML reports for your phone, saved queries, your manual tags and share cards.</li></ul>
+<li>Does not collect personal data. It writes only to MQL5 &gt; Files &gt; EventOwl: your display settings, your firm preset choice, a record of the stop loss of positions opened while the panel runs, and the files you ask for: CSV exports, HTML reports for your phone, saved queries, your manual tags and share cards.</li></ul>
 </div>
 </details>
 <details>
 <summary>What it reads</summary>
 <div class="details-body">
-<ul><li>Your account history: deals and orders, read with the standard MT5 history functions.</li>
+<ul><li>Your account history: deals and orders, read with the standard MetaTrader 5 history functions.</li>
 <li>M1 bars of the symbols you traded.</li>
-<li>The MT5 economic calendar: high-importance events of the currencies you traded.</li>
+<li>The MetaTrader 5 economic calendar: high-importance events of the currencies you traded.</li>
 <li>Symbol properties and conversion rates, to turn the stop loss distance into money (1R).</li></ul>
 <h3>EventOwl Pro also reads</h3>
 <ul><li>Ticks of the symbols you traded, for trades of the last 30 days by default (input).</li>
 <li>M5 bars of the chart symbol, up to 400 days back, for News reaction.</li>
-<li>More of the MT5 economic calendar: high-importance events of the chart symbol's currencies in the last 400 days (News reaction), and of the chart symbol's and your open positions' currencies in the next 8 days (Event Radar).</li>
+<li>More of the MetaTrader 5 economic calendar: high-importance events of the chart symbol's currencies in the last 400 days (News reaction), and of the chart symbol's and your open positions' currencies in the next 8 days (Event Radar).</li>
 <li>Your open positions and the account equity, for Prop Guard live status and the Event Radar.</li>
 <li>A Strategy Tester HTML report, only if you copy one to MQL5 &gt; Files &gt; EventOwl &gt; import.</li></ul>
 </div>
@@ -264,22 +266,23 @@
 <details>
 <summary>Known limitations</summary>
 <div class="details-body">
-<ul><li>MAE and MFE come from M1 bars. The minutes of entry and exit are cut at the stop loss and take profit of the trade, or at the exit price; the rest is approximate. Spread at entry from the M1 bar is approximate too.</li>
-<li>MAE and MFE need the terminal's M1 history. Trades older than it (Tools &gt; Options &gt; Charts &gt; Max bars in chart) show no MAE and MFE, and the panel counts them.</li>
+<ul><li>R needs the stop loss that was set when the trade was opened. A stop loss set later is known only if the panel was running at that time. Trades without a known stop loss show no R unless you set a 1R rule in the inputs.</li>
+<li>MAE and MFE come from M1 bars. The minutes of entry and exit are cut at the stop loss and take profit of the trade, or at the exit price; the rest is approximate. Spread at entry from the M1 bar is approximate too.</li>
+<li>MAE and MFE need the terminal's M1 history. Trades older than it (Tools &gt; Options &gt; Charts &gt; Max bars in chart) show no MAE and MFE; the Overview shows how many. With 100,000 bars this is about 3 months for a symbol that trades around the clock.</li>
 <li>1R uses current conversion rates for symbols not quoted in the account currency.</li>
-<li>A stop loss set after entry is known only if the panel was running at that time.</li>
-<li>Economic calendar times are corrected for daylight saving with the broker time model (default: New York + 7 h).</li>
+<li>To match trades to releases, sessions and fix windows the panel needs your broker's server time zone. The default, New York time + 7 hours (GMT+2 in winter, GMT+3 in summer), fits many MetaTrader 5 brokers. If your broker is different, the panel reports that the server time offset does not match the time model and shows no event tags until you set the input Server time model; session and fix tags depend on the same setting.</li>
 <li>The economic calendar may not be reachable on some networks; event tags are then off and the panel says so.</li>
-<li>The economic calendar is not available in the Strategy Tester.</li>
-<li>It is an Expert Advisor, and a chart runs one Expert Advisor: open a new chart for it. Attached to a chart, it replaces the Expert Advisor running there.</li>
+<li>In the Strategy Tester there is no account history and no economic calendar, so the panel shows no data.</li>
+<li>It is an Expert Advisor, so it needs a chart of its own: attached to a chart, it replaces the Expert Advisor running there.</li>
 <li>Major events are chosen by event code; the list is published with the formulas. Set the input to every high-importance event to see the rest.</li></ul>
 <h3>In EventOwl Pro</h3>
-<ul><li>Strategy Tester reports have no position ids and do not say whether the account was netting or hedging. A reversal (in/out) deal, or an exit larger than any one entry, marks a netting report, read like a live netting account: one position per symbol. Without that sign each entry deal is a position, so a netting report then shows its scale-ins as separate trades: an exit goes to the open position whose entry price explains its profit, or whose order carried the stop or target level in its comment, else first in, first out per symbol.</li>
+<ul><li>Strategy Tester reports do not say whether the account was netting or hedging. The panel works it out from the deals. A netting report that shows no sign of netting is read as hedging, so its scale-ins appear as separate trades; the totals stay the same. The full matching rule is in the blog post.</li>
 <li>Replay and reshuffles reuse your own past R values. They do not model future trades or changing markets.</li>
 <li>Firm presets are the rules as published on the date shown, read from each firm's site. Firms change rules, sometimes by purchase date, and measure in different ways; the panel lists where its measure differs. Check your firm's current terms. The panel warns, it never closes positions.</li>
 <li>The rule simulator tests rules on the same past trades that suggested them. With few trades, differences can be chance.</li>
 <li>Tick refinement covers trades of the last 30 days by default (input). Older trades keep the M1 bar spread; how far back ticks reach depends on the broker.</li>
 <li>Prop Guard news windows use every high-importance event, not only the major ones, because firms define news more widely.</li>
+<li>The Free Demo button of the MQL5 Market runs a product only in the Strategy Tester. The tester has no account history and no economic calendar, and it passes no mouse clicks to the panel, so the demo opens an empty panel whose tabs do not respond. The screenshots and the video show every tab with sample data.</li>
 <li>News reaction uses the terminal's M5 history (up to 400 days back) and the calendar's own better or worse flag. A past tendency does not say what the next release will do.</li>
 <li>Phone alerts need your MetaQuotes ID in Tools &gt; Options &gt; Notifications. MetaTrader limits how many notifications it sends per minute.</li></ul>
 </div>
@@ -297,6 +300,6 @@
 </div>
 </section>
 </main>
-<footer><div class="wrap"><p>EventOwl and EventOwl Pro 1.00 for MetaTrader 5. A read-only panel. It never opens, changes or closes orders. It describes what already happened and does not forecast.</p><p>Contact: <a href="https://github.com/Lapdawgg/eventrlens/issues">GitHub issues</a>, or a private message to the author on MQL5.com.</p><p>Last updated 2026-11-23.</p></div></footer>
+<footer><div class="wrap"><p>EventOwl and EventOwl Pro 1.00 for MetaTrader 5. A read-only panel. It never opens, changes or closes orders. Its numbers describe what already happened.</p><p>Contact: <a href="https://github.com/Lapdawgg/eventrlens/issues">GitHub issues</a>, or a private message to the author on MQL5.com.</p><p>MetaTrader is a trademark of MetaQuotes Ltd. EventOwl is an independent product, not affiliated with MetaQuotes, any broker or any prop firm named here; firm names only say whose published rules a preset was read from. This site sets no cookies and has no trackers.</p><p>Last updated 2026-11-29.</p></div></footer>
 </body>
 </html>

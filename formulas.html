@@ -23,7 +23,7 @@
 
 </head>
 <body class="sub">
-<header><div class="wrap"><a class="brand" href="index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="owl-silver.png"><img src="owl-graphite.png" width="22" height="36" alt=""></picture>EventOwl</a><nav><a href="index.html">Home</a> <a href="formulas.html" aria-current="page">Formulas</a> <a href="verify.html">Verify in 5 minutes</a> <a href="faq.html">FAQ</a> <a href="comparison.html">Comparison</a> <a href="guides.html">Guides</a> <a href="changelog.html">Changelog</a></nav><a class="nav-cta" href="index.html#pro"><span>Be exclusive</span></a></div></header>
+<header><div class="wrap"><a class="brand" href="index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="owl-silver.png"><img src="owl-graphite.png" width="22" height="36" alt=""></picture>EventOwl</a><nav><a href="index.html">Home</a> <a href="formulas.html" aria-current="page">Formulas</a> <a href="verify.html">Verify in 5 minutes</a> <a href="faq.html">FAQ</a> <a href="comparison.html">Comparison</a> <a href="guides.html">Guides</a> <a href="changelog.html">Changelog</a></nav><a class="nav-cta" href="index.html#pro"><span>EventOwl Pro</span></a></div></header>
 <main class="wrap">
 <h1>EventOwl formulas: R multiple, MAE, MFE, event tags and statistics</h1>
 <p>Every number EventOwl shows, and exactly how it is calculated, for engine version 1.00. The same definitions appear behind the i icons in the panel, and every input is in the audit CSV, so you can repeat any calculation. All times in the history are trade server time; the panel converts them to UTC with a server time model. Money is in the account currency.</p>
@@ -142,7 +142,8 @@
 </li></ul>
 <h2 id="11-reconcile">11. Reconcile</h2>
 <ul><li><strong>Balance check:</strong> Sum of every deal's profit + swap + commission + fee (deposits included) vs. <code>ACCOUNT_BALANCE</code>. With the full history selected the difference must be 0.00.</li>
-<li><strong>Split:</strong> The sum is split into trades and other deals (deposits, withdrawals, credits, unattached charges). This lets it be compared with the MT5 History tab.</li></ul>
+<li><strong>Credit:</strong> Deals of type credit (broker credit, a bonus booked as credit) are left out of the sum and shown on their own line, because MetaTrader keeps credit in <code>ACCOUNT_CREDIT</code>, outside the balance. The balance used for &quot;percent of the balance at entry&quot; and for Prop Guard leaves credit out in the same way.</li>
+<li><strong>Split:</strong> The sum is split into trades and other deals (deposits, withdrawals, unattached charges). This lets it be compared with the MT5 History tab.</li></ul>
 <h2 id="12-pro-big-r-finder">12. Pro: Big R finder</h2>
 <ul><li><strong>Trades used:</strong> Closed trades with a usable R (R estimates can be excluded).</li>
 <li><strong>Group:</strong> The top (or bottom) 10% or 20% of these trades by R, at least 1 trade: group size = ceil(fraction x N).</li>
@@ -284,13 +285,13 @@
 <li><strong>Magic number:</strong> The magic number of the first entry deal. &quot;0 (manual)&quot; is magic 0, which manual trades carry. A Strategy Tester report has no magic numbers: its trades show &quot;not in the report&quot;.</li></ul>
 <h2 id="known-limitations">Known limitations</h2>
 <ul><li><strong>M1 approximation:</strong> MAE/MFE from M1 is approximate: the edge bars are cut only where a stop, a target or the exit price shows where the trade was (section 3), and the SHORT ask comes from the bar spread.</li>
-<li><strong>M1 depth:</strong> The terminal keeps M1 bars only back to a limit (Tools &gt; Options &gt; Charts &gt; Max bars in chart; 100,000 bars is about 4 to 5 months). Older trades show no MAE/MFE and are counted as &quot;no price data&quot;. After 3 empty requests in a row for a symbol, older trades of that symbol are not requested again until Refresh.</li>
+<li><strong>M1 depth:</strong> The terminal keeps M1 bars only back to a limit (Tools &gt; Options &gt; Charts &gt; Max bars in chart; 100,000 bars is about 3 months for a symbol that trades around the clock). Older trades show no MAE/MFE and are counted as &quot;no price data&quot;. After 3 empty requests in a row for a symbol, older trades of that symbol are not requested again until Refresh.</li>
 <li><strong>Tick depth:</strong> Tick data at IC Markets reaches about 6 months back for USTEC/BTCUSD.</li>
 <li><strong>Conversion rates:</strong> 1R and excursion money use current conversion rates for non-USD-quoted symbols.</li>
 <li><strong>Unrecorded SLs:</strong> An SL set after entry is unknown unless the panel was running.</li>
 <li><strong>Calendar network:</strong> The economic calendar may not be reachable on some networks; event tags are then off.</li>
 <li><strong>Strategy Tester:</strong> The calendar is not available in the Strategy Tester.</li></ul>
 </main>
-<footer><div class="wrap"><p>EventOwl and EventOwl Pro 1.00 for MetaTrader 5. A read-only panel. It never opens, changes or closes orders. It describes what already happened and does not forecast.</p><p>Contact: <a href="https://github.com/Lapdawgg/eventrlens/issues">GitHub issues</a>, or a private message to the author on MQL5.com.</p><p>Last updated 2026-11-23.</p></div></footer>
+<footer><div class="wrap"><p>EventOwl and EventOwl Pro 1.00 for MetaTrader 5. A read-only panel. It never opens, changes or closes orders. Its numbers describe what already happened.</p><p>Contact: <a href="https://github.com/Lapdawgg/eventrlens/issues">GitHub issues</a>, or a private message to the author on MQL5.com.</p><p>MetaTrader is a trademark of MetaQuotes Ltd. EventOwl is an independent product, not affiliated with MetaQuotes, any broker or any prop firm named here; firm names only say whose published rules a preset was read from. This site sets no cookies and has no trackers.</p><p>Last updated 2026-11-29.</p></div></footer>
 </body>
 </html>
