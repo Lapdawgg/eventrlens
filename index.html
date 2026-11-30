@@ -27,7 +27,7 @@
 <main class="home">
 <section class="hero">
 <div class="wrap">
-<p class="status-pill"><span class="dot"></span>Pre-release <span class="sep">&middot;</span> v1.00 <span class="sep">&middot;</span> updated 29 Nov 2026</p>
+<p class="status-pill"><span class="dot"></span>Pre-release <span class="sep">&middot;</span> v1.00 <span class="sep">&middot;</span> updated 30 Nov 2026</p>
 <p class="eyebrow">For MetaTrader 5. Read-only.</p>
 <h1>See how your trades do around the news.</h1>
 <p class="lead">EventOwl puts the major economic release next to each closed trade and shows its R, MAE and MFE.</p>
@@ -272,7 +272,7 @@
 <li>1R uses current conversion rates for symbols not quoted in the account currency.</li>
 <li>To match trades to releases, sessions and fix windows the panel needs your broker's server time zone. The default, New York time + 7 hours (GMT+2 in winter, GMT+3 in summer), fits many MetaTrader 5 brokers. If your broker is different, the panel reports that the server time offset does not match the time model and shows no event tags until you set the input Server time model; session and fix tags depend on the same setting.</li>
 <li>The economic calendar may not be reachable on some networks; event tags are then off and the panel says so.</li>
-<li>In the Strategy Tester there is no account history and no economic calendar, so the panel shows no data.</li>
+<li>The Strategy Tester has no account history and no economic calendar, so the panel cannot show your own trades there.</li>
 <li>It is an Expert Advisor, so it needs a chart of its own: attached to a chart, it replaces the Expert Advisor running there.</li>
 <li>Major events are chosen by event code; the list is published with the formulas. Set the input to every high-importance event to see the rest.</li></ul>
 <h3>In EventOwl Pro</h3>
@@ -282,7 +282,8 @@
 <li>The rule simulator tests rules on the same past trades that suggested them. With few trades, differences can be chance.</li>
 <li>Tick refinement covers trades of the last 30 days by default (input). Older trades keep the M1 bar spread; how far back ticks reach depends on the broker.</li>
 <li>Prop Guard news windows use every high-importance event, not only the major ones, because firms define news more widely.</li>
-<li>The Free Demo button of the MQL5 Market runs a product only in the Strategy Tester. The tester has no account history and no economic calendar, and it passes no mouse clicks to the panel, so the demo opens an empty panel whose tabs do not respond. The screenshots and the video show every tab with sample data.</li>
+<li>The Free Demo button of the MQL5 Market runs a product only in the Strategy Tester, which has no account history and no economic calendar. With visual mode on, the panel there shows SAMPLE DATA: 191 simulated trades shipped with the product, not your account. The tabs change by themselves until you click the panel. Clicks work while the test is running; the mouse wheel does not, so the demo has scroll buttons. When the test ends, the panel stays on the chart and no longer responds. Without visual mode there is nothing to see.</li>
+<li>The demo leaves out what needs a live or demo chart: the Event Radar, Prop Guard live status, report import, saved queries, manual tags and every export. Its News reaction tab shows a recorded XAUUSD sample, not the tested symbol, and its Prop Guard uses example rules unless you enter rules in the tester's inputs.</li>
 <li>News reaction uses the terminal's M5 history (up to 400 days back) and the calendar's own better or worse flag. A past tendency does not say what the next release will do.</li>
 <li>Phone alerts need your MetaQuotes ID in Tools &gt; Options &gt; Notifications. MetaTrader limits how many notifications it sends per minute.</li></ul>
 </div>
@@ -300,6 +301,6 @@
 </div>
 </section>
 </main>
-<footer><div class="wrap"><p>EventOwl and EventOwl Pro 1.00 for MetaTrader 5. A read-only panel. It never opens, changes or closes orders. Its numbers describe what already happened.</p><p>Contact: <a href="https://github.com/Lapdawgg/eventrlens/issues">GitHub issues</a>, or a private message to the author on MQL5.com.</p><p>MetaTrader is a trademark of MetaQuotes Ltd. EventOwl is an independent product, not affiliated with MetaQuotes, any broker or any prop firm named here; firm names only say whose published rules a preset was read from. This site sets no cookies and has no trackers.</p><p>Last updated 2026-11-29.</p></div></footer>
+<footer><div class="wrap"><p>EventOwl and EventOwl Pro 1.00 for MetaTrader 5. A read-only panel. It never opens, changes or closes orders. Its numbers describe what already happened.</p><p>Contact: <a href="https://github.com/Lapdawgg/eventrlens/issues">GitHub issues</a>, or a private message to the author on MQL5.com.</p><p>MetaTrader is a trademark of MetaQuotes Ltd. EventOwl is an independent product, not affiliated with MetaQuotes, any broker or any prop firm named here; firm names only say whose published rules a preset was read from. This site sets no cookies and has no trackers.</p><p>Last updated 2026-11-30.</p></div></footer>
 </body>
 </html>
