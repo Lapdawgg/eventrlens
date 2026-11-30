@@ -2,7 +2,7 @@
 
 > EventOwl reads the closed trades of your MetaTrader 5 account. For each trade it shows MAE and MFE (maximum adverse and maximum favourable excursion: how far the price went against the trade and in its favour), the R multiple (the result divided by the amount risked at the initial stop loss) and the major economic release and fix window near it. It draws the equity curve with its maximum drawdown, breaks your results down by session, symbol, direction, weekday, hour and magic number, and says in plain words what stands out.
 
-A read-only panel. It never opens, changes or closes orders. Version 1.00 for MetaTrader 5. Not yet on the MQL5 Market (planned category: Utilities).
+A read-only panel. It never opens, changes or closes orders. Version 1.00 for MetaTrader 5. MQL5 Market category Utilities.
 
 ## EventOwl
 - Builds trades from the account history: partial closes, netting reversals, separate commission deals and swaps
@@ -68,7 +68,7 @@ A read-only panel. It never opens, changes or closes orders. Version 1.00 for Me
 - The economic calendar may not be reachable on some networks; event tags are then off and the panel says so.
 - The Strategy Tester has no account history and no economic calendar, so the panel cannot show your own trades there.
 - It is an Expert Advisor, so it needs a chart of its own: attached to a chart, it replaces the Expert Advisor running there.
-- Major events are chosen by event code; the list is published with the formulas. Set the input to every high-importance event to see the rest.
+- Major events are chosen by event code; the i icon of the Event column lists them. Set the input to every high-importance event to see the rest.
 - Strategy Tester reports do not say whether the account was netting or hedging. The panel works it out from the deals. A netting report that shows no sign of netting is read as hedging, so its scale-ins appear as separate trades; the totals stay the same. The full matching rule is in the blog post.
 - Replay and reshuffles reuse your own past R values. They do not model future trades or changing markets.
 - Firm presets are the rules as published on the date shown, read from each firm's site. Firms change rules, sometimes by purchase date, and measure in different ways; the panel lists where its measure differs. Check your firm's current terms. The panel warns, it never closes positions.

@@ -59,4 +59,4 @@ Vote for what comes next: [open ideas, most votes first](https://github.com/Lapd
 
 This repository holds only the built documentation site of EventOwl and EventOwl Pro 1.00 for MetaTrader 5. The product source code is not here.
 
-Last updated 2026-11-30.
+Last updated 2026-12-01.
