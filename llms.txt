@@ -69,7 +69,7 @@ A read-only panel. It never opens, changes or closes orders. Version 1.00 for Me
 - The Strategy Tester has no account history and no economic calendar, so the panel cannot show your own trades there.
 - It is an Expert Advisor, so it needs a chart of its own: attached to a chart, it replaces the Expert Advisor running there.
 - Major events are chosen by event code; the i icon of the Event column lists them. Set the input to every high-importance event to see the rest.
-- Strategy Tester reports do not say whether the account was netting or hedging. The panel works it out from the deals. A netting report that shows no sign of netting is read as hedging, so its scale-ins appear as separate trades; the totals stay the same. The full matching rule is in the blog post.
+- Strategy Tester reports do not say whether the account was netting or hedging. The panel works it out from the deals. A netting report that shows no sign of netting is read as hedging, so its scale-ins appear as separate trades; the totals stay the same.
 - Replay and reshuffles reuse your own past R values. They do not model future trades or changing markets.
 - Firm presets are the rules as published on the date shown, read from each firm's site. Firms change rules, sometimes by purchase date, and measure in different ways; the panel lists where its measure differs. Check your firm's current terms. The panel warns, it never closes positions.
 - The rule simulator tests rules on the same past trades that suggested them. With few trades, differences can be chance.
