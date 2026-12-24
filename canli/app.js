@@ -319,13 +319,14 @@ function draw() {
   cx.fillStyle = '#fff'; cx.textAlign = 'left'; cx.font = '600 12px ' + css.font; if (css.up === '#35c777') cx.fillStyle = '#000';
   cx.fillText(num(s.mid, d), plotW + 8, Math.max(11, Math.min(plotH - 11, y)) + .5);
   const tag = $('tag');
-  tag.hidden = !(sp && est);
+  tag.hidden = !(sp && est); let under = false;
   if (!tag.hidden) {
     const inside = stopY > 16 && stopY < plotH - 16, ty = Math.max(16, Math.min(plotH - 16, stopY));
-    tag.style.top = ty + 'px'; tag.style.right = gut + 'px'; tag.style.borderRadius = '8px';
+    under = ty < 42; tag.style.top = ty + 'px'; tag.style.right = gut + 'px'; tag.style.borderRadius = '8px';
     const t = 'Stop ' + (inside ? '' : stopY > plotH / 2 ? '↓ ' : '↑ ') + num(sp.price, 1) + (rp ? (sp.hit === null ? '' : ` · ${sp.hit}. saniyede vuruldu`) : sp.hit ? ' vuruldu' : ' · ' + pct(shown));
     if (tag.textContent !== t) tag.textContent = t;
   }
+  $('tip').style.top = under ? '34px' : '';
   $('back').hidden = !rp && view.off < 3; $('spd').hidden = !rp;
 }
 let dir = 0, frames = 0;
